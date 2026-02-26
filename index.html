@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Statis Bootstrap Simple</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Warung Bakso </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel Banner -->
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="333.png" class="d-block w-100" alt="gambar1">
+      </div>
+      <div class="carousel-item">
+        <img src="444.png" class="d-block w-100" alt="gamabr2">
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="alert alert-info">
+      Selamat datang di Website UMKM Warung Bakso.
+    </div>
+  </div>
+
+  <main class="container my-4">
+    <div class="row">
+
+      <!-- Sidebar -->
+      <aside class="col-md-3 mb-3">
+        <div class="card">
+          <div class="card-header bg-dark text-white">
+            Menu
+          </div>
+          <div class="card-body">
+            <p>Bakso Besar</p>
+            <p>Bakso Kecil</p>
+            <p>Mie Ayam Bakso</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Konten Utama -->
+      <section class="col-md-9">
+        <div class="card">
+          <div class="card-body">
+            <h2 class="card-title">Konten Utama</h2>
+            <p class="card-text">
+              Silakan hubungi pemilik UMKM melalui form berikut:
+            </p>
+
+            <button class="btn btn-primary mb-3">Selengkapnya</button>
+
+            <!-- Galeri Card Bakso -->
+            <h4 class="mt-4">Galeri Warung Bakso</h4>
+            <div class="row mb-4">
+
+              <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                  <img src="mie.jpeg" class="card-img-top" alt="Mie Ayam Bakso">
+                  <div class="card-body">
+                    <h5 class="card-title">Mie Ayam Bakso</h5>
+                    <p class="card-text">Mie Ayam yang di beri Bakso Jumbo bikin tambah kenyang.</p>
+                    <span class="badge bg-success">Best Seller</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                  <img src="menu.jpeg" class="card-img-top" alt="Bakso Kecil">
+                  <div class="card-body">
+                    <h5 class="card-title">Menu Makanan</h5>
+                    <p class="card-text">Tersedia Berbagai Aneka Makanan .</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                  <img src="wrong.jpeg" class="card-img-top" alt="Warung Bakso">
+                  <div class="card-body">
+                    <h5 class="card-title">Suasana Warung</h5>
+                    <p class="card-text">Tempat nyaman untuk makan bersama.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Carousel Menu Bakso -->
+            <h4 class="mt-4">Menu Andalan</h4>
+            <div id="carouselBakso" class="carousel slide mb-4" data-bs-ride="carousel">
+              <div class="carousel-inner rounded shadow">
+
+                <div class="carousel-item active">
+                  <img src="mie2.jpeg" class="d-block w-100" alt="Mie Ayam Bakso">
+                  <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+                    <h5>Mie Ayam Bakso</h5>
+                    <p>Kuah gurih dan daging premium.</p>
+                  </div>
+                </div>
+
+                <div class="carousel-item">
+                  <img src="seblk.jpeg" class="d-block w-100" alt="Seblak">
+                  <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+                    <h5>Seblak</h5>
+                    
+                    
+                    <p>Kuah pedas yang kaya rempah</p>
+                  </div>
+                </div>
+
+                <div class="carousel-item">
+                  <img src="urat.jpg" class="d-block w-100" alt="Bakso besar">
+                  <div class="carousel-caption bg-dark bg-opacity-50 rounded">
+                    <h5>Bakso Besar</h5>
+                    <p>Ukuran besar dan mengenyangkan.</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselBakso" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselBakso" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+              </button>
+            </div>
+
+            <!-- Form Kontak -->
+            <h4 class="mt-4">Form Kontak UMKM</h4>
+            <form>
+              <div class="mb-3">
+                <label for="nama" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="nama" placeholder="Masukkan nama Anda" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Masukkan email Anda" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="pesan" class="form-label">Pesan</label>
+                <textarea class="form-control" id="pesan" rows="4" placeholder="Tulis pesan Anda" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-success">Kirim Pesan</button>
+              <button type="reset" class="btn btn-secondary">Reset</button>
+            </form>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2026 Warung Bakso Mantap</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
